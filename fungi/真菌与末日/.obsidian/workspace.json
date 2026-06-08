@@ -1,0 +1,202 @@
+{
+  "main": {
+    "id": "ca74eb68aff34e58",
+    "type": "split",
+    "children": [
+      {
+        "id": "d098f8789a4da193",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a486b51b1b5859c4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "brain dump/随便的思考.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "33d47ccf9db6ec5f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "正文/2. 睁眼，对话.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c7639c9ac0a1f1c2",
+    "type": "split",
+    "children": [
+      {
+        "id": "0c1508616103e2ca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8d85df402b492de3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "522b4f0af7c4f534",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "幸存者",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "a981bc9fad21155f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4c176412f50a1a68",
+    "type": "split",
+    "children": [
+      {
+        "id": "c1d52c5e304761c3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8e4664f2a3cef5ed",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "正文/2. 睁眼，对话.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "df7016f79efcf296",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "正文/2. 睁眼，对话.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "4e3fd85b0f0c3f8a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "4b9a9fc0c27c7175",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "正文/2. 睁眼，对话.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "33d47ccf9db6ec5f",
+  "lastOpenFiles": [
+    "brain dump/雪花.md",
+    "brain dump/随便的思考.md",
+    "正文/2. 睁眼，对话.md",
+    "正文/1. 醒来.md",
+    "正文/醒来.sync-conflict-20240217-211400-NAZW4YT.md",
+    "写作训练.md",
+    "正文/~syncthing~醒来.md.tmp",
+    "正文",
+    "~syncthing~写作训练.md.tmp",
+    "202px-String_with_an_anchored_twist_to_change_direction.jpg",
+    "dump.md",
+    "~syncthing~dump.md.tmp",
+    "写作训练.sync-conflict-20240129-111403-NAZW4YT.md",
+    "~syncthing~写作训练.sync-conflict-20240129-111403-NAZW4YT.md.tmp",
+    "inbox/inbox.md",
+    "真菌生态学：个体描述~00总体设计.md",
+    "未命名.md",
+    "inbox/真菌生态学：个体描述~01初期：吞食者.md",
+    "inbox/真菌生态学：集体~聚合与联合.md",
+    "inbox/真菌生态学：集体~行为机制（尸锋）.md",
+    "inbox/真菌生态学：集体~通讯机制.md",
+    "inbox/移动发电站.md",
+    "inbox/轮流睡觉.md",
+    "inbox/真菌生态学：微观解释~饥饿.md",
+    "inbox/真菌生态学：微观解释~长潜伏期与获得性单方向抵抗力下降.md",
+    "inbox/真菌生态学：微观解释~血脑屏障的突破与人类认知能力的再利用.md",
+    "inbox/真菌生态学：微观解释~交替变异.md",
+    "inbox/性爱聆听.md",
+    "inbox/世界各处的情形~台北-台中平原：同时硬吃了一颗台风.md",
+    "inbox/和医生有亲密关系，并且某次被录音.md",
+    "inbox/世界各处的情形~嘉禾：渔光水库.md",
+    "inbox/世界各处的情形~加沙：丧尸，流行病，毒气弹与155.md",
+    "inbox/~syncthing~主角团设定：老师.md.tmp",
+    "inbox/~syncthing~主角团设定：医生.md.tmp",
+    "inbox/~syncthing~真菌生态学：集体~聚合与联合.md.tmp",
+    "inbox/~syncthing~坦克.md.tmp",
+    "inbox/~syncthing~真菌生态学：集体~通讯机制.md.tmp"
+  ]
+}
